@@ -1,6 +1,6 @@
 cask "collie" do
-  version "0.1.12"
-  sha256 "b14fa5d9fcfbba66e64377557b9933df871483568f1960a7c299d5feaa0d5630"
+  version "0.2.0"
+  sha256 "56b355367f04d460ee64c60258437ed8a1370c56b4482e2855083252f3446bb1"
 
   url "https://github.com/parksb/collie/releases/download/v#{version}/Collie_aarch64.app.tar.gz"
   name "Collie"
