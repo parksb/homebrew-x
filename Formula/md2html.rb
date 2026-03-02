@@ -1,6 +1,6 @@
 class Md2html < Formula
-  version "0.0.10"
-  sha256 "f8e763f1c3e0c276e84a1426b9ca4cd8c8f868c5ed0a965db55be89992addbeb"
+  version "0.0.11"
+  sha256 "63f46fa87eb4a618f067364702895fd6b2696ace009ca5768775c22c5964016c"
 
   url "https://github.com/parksb/md2html/releases/download/#{version}/md2html.tar.gz"
   desc "cat input.md | md2html --template github > output.html"
