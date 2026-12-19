@@ -6,10 +6,10 @@ class Doyaji < Formula
 
   if Hardware::CPU.arm?
     url "https://github.com/parksb/doyaji/releases/download/v#{version}/doyaji-v#{version}-arm64.tar.gz"
-    sha256 "REPLACE_WITH_ARM64_SHA256"
+    sha256 "57f1c6b7d8f900524ba55942891f348baaf128c139964ab3ab824c73116e81f7"
   else
     url "https://github.com/parksb/doyaji/releases/download/v#{version}/doyaji-v#{version}-x86_64.tar.gz"
-    sha256 "REPLACE_WITH_X86_64_SHA256"
+    sha256 "a906ef12c71aa52e95e81ff41084118fa546599104c758654197f66775131b3b"
   end
 
   depends_on "python@3.13"
