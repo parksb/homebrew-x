@@ -1,15 +1,15 @@
 class Doyaji < Formula
-  version "0.1.0"
+  version "0.1.1"
   desc "Scriptable backtesting CLI for portfolios and custom Python strategies"
   homepage "https://github.com/parksb/doyaji"
   license "MIT"
 
   if Hardware::CPU.arm?
     url "https://github.com/parksb/doyaji/releases/download/v#{version}/doyaji-v#{version}-arm64.tar.gz"
-    sha256 "57f1c6b7d8f900524ba55942891f348baaf128c139964ab3ab824c73116e81f7"
+    sha256 "5710bf5660d2055bf34e1ef94911ad2e763707331afe9f8ab26ab198485a7756"
   else
     url "https://github.com/parksb/doyaji/releases/download/v#{version}/doyaji-v#{version}-x86_64.tar.gz"
-    sha256 "a906ef12c71aa52e95e81ff41084118fa546599104c758654197f66775131b3b"
+    sha256 "badb42bd7cead24a853bf17e8f964c7bae08672a5cdb014eeb6892ecf019413c"
   end
 
   depends_on "python@3.13"
